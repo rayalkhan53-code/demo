@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* background-color: pink; */
+      }
+      
+      body{
+        background-color: rgba(104, 81, 88, 0.837);
+      }
+      .main {
+        height: 450px;
+        width: 650px;
+        /* border: 2px solid black; */
+        margin-top: 4px;
+        margin-left: 30px;
+        position: relative;
+      
+      }
+
+      .main2 {
+        height: 257px;
+        width: 650px;
+        /* border: 2px solid black; */
+        background-color: white;
+        border-radius: 20px;
+         animation: float 3s ease-in-out infinite;
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+           
+       
+      }
+
+
+
+      .main3 {
+        height: 200px;
+        width: 650px;
+        /* border: 2px solid rgb(79, 15, 15); */
+        background-color: rgba(210, 240, 239, 0.808);
+        margin-top: -20px;
+        border-radius: 20px;
+         animation: float 3s ease-in-out infinite;
+      }
+
+      .main3-1 {
+        height: 150px;
+        width: 290px;
+        /* border: 1px solid black; */
+        margin-top: 30px;
+        margin-left: 25px;
+        background-color: rgba(233, 227, 227, 0.956);
+      }
+
+      .main3-2 {
+        height: 150px;
+        width: 290px;
+        /* border: 1px solid black; */
+        margin-top: -150px;
+        margin-left: 330px;
+         background-color: rgba(233, 227, 227, 0.956);
+      }
+
+      .side {
+        height: 320px;
+        width: 230px;
+        /* border: 2px solid black; */
+        margin-top: -380px;
+        margin-left: 750px;
+      }
+
+      #a {
+        font-size: 16px;
+        font-family:sans-serif;
+        padding: 40px 60px;
+        margin-top: 30px;
+        font-weight: bolder;
+      }
+      #a h2{
+        font-size: 25px;
+        font-weight: lighter;
+      }
+      
+      #a1{
+        height: 30px;
+        width: 300px;
+        font-size: 12px;
+        margin-left: 60px;
+        margin-top: -30px;
+      }
+       
+      #img{
+        height: 150px;
+        width: 150px;
+        /* border: 1px solid black; */
+        margin-top: -110px;
+        margin-left: 440px;
+        border-radius: 50%;
+         animation: float 3s ease-in-out infinite;
+      }
+      @keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+      #img img{
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      #edu h2{
+        text-align: center;
+        text-decoration: underline;
+      }
+      #edu h5 {
+        text-decoration: none;
+        text-align: center;
+        line-height: 30px;
+      }
+     #edu #sse{
+        line-height: 20px;
+      }
+
+      #cert h2{
+        text-align: center;
+        text-decoration: underline;
+      }
+      #cert h5{
+        padding: 20px;
+        line-height: 0px;
+      }
+     
+
+      .side{
+        background-color: aliceblue;
+        border-radius: 30px;
+        transition: 0.3s ease-in-out;
+        
+      }
+
+      .side:hover{
+        /* background-color: bisque; */
+        background-color: #d8c3c3;
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+       
+  transform: scale(1.05);
+  transition: 0.3s;
+
+      }
+
+
+      #logo{
+        height: 100px;
+        width: 100px;
+        border-radius: 50%;
+        /* border: 1px solid black; */
+        align-items: center;
+        justify-content: center;
+        margin-top: 30px;
+        margin-left: 60px;
+      }
+      #logo img{
+          width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover; 
+      }
+         
+      #logo img hr hr {
+        color: black;
+        size: 10px;
+      }
+   
+       #sa{
+        text-align: center;
+        margin-top: 10px;
+       }
+      
+       #sd{
+        text-align: center;
+        font-weight: lighter;
+        /* text-decoration: underline; */
+       }
+       #dtl{
+           /* height: 380px;
+           width: 180px; */
+        margin-top: 15px;
+        padding: 10px;
+        letter-spacing: 0.5px;
+        font-weight: lighter;
+        text-align: center;
+        
+       
+       }
+
+   
+    </style>
+  </head>
+  <body>
+    <div class="back">
+      <div class="main">
+        <div class="main2">
+          <div id="a"><h1>Hi,I am Rayal Khan,</1><br> 
+         <h2>Software Developer</h2> </div>
+           <div id="a1">
+              <p>A passionate Software Developer who loves building modern and responsive web applications. I enjoy solving real-world problems through clean and efficient code. I am continuously learning new technologies to improve my skills and create better digital experiences.</p>
+           </div>
+
+           <div id="img"> <img src="./pic1.jpeg" alt="img"></div>
+        </div>
+
+        <div class="main3">
+          <!-- < esme do bnega></esme> -->
+          <div class="main3-1">
+               <div id="edu">
+                <h2>Qualification.</h2>
+                <h5> Greduate: Computer application (BCA)</h3>
+                <h5>Diploma: Advance Diploma In Compuer </h5>
+                <h5>HSE-12<sup>th</sup>: R,L Academy Salempur Haraiya </h5>
+                 <h5 id="sse">SSE-10<sup>th</sup>: R,L Academy Salempur Haraiya </h5>
+               </div>
+          </div>
+          <div class="main3-2"> 
+            <div id="cert">
+                <h2>Certificates.</h2>
+                  <h5>Digi{Coder} : AI Prompt Engineering</h5>
+                <h5>Deloitte. :Technogy Job Simulation</h5>
+                <h5>Forage : Data Labeling Job Simulation</h5>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+        <!-- <div id="pp">
+            <h4>PORTFOLIO</h4>
+        </div> -->
+
+      <div class="side">
+        <div id="logo">
+         <img src="./pic1.jpeg">
+         <hr><hr>
+        </div>
+        <h4 id="sa">
+            Hi,I am Rayal khan
+        </h4>
+        <h4 id="sd">Software Developer</h5>
+
+            <div id="dtl">
+                <h5>Passionate MERN Stack Developer with hands-on experience in building full-stack web applications. Skilled in frontend development with React and backend development using Node.js and Express, along with MongoDB for database management.</h5>
+            </div>
+      </div>
+      
+    </div>
+  </body>
+</html>
